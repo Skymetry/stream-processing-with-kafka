@@ -38,7 +38,7 @@ public class StoresQueryService {
      */
     public Long getAllTimesVisitsForUrl(String url) {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
-
+        return 0L;
     }
 
     /**
@@ -49,7 +49,7 @@ public class StoresQueryService {
      */
     public Map<String, Long> getAllTimesVisits() {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
-
+        return new HashMap<>();
     }
 
     /**
@@ -69,7 +69,7 @@ public class StoresQueryService {
      */
     public Map<Long, Long> getVisitsPerUrlPerMinute(String url, long timeFrom, long timeTo) {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
-
+        return new HashMap<>();
     }
 
     /**
@@ -88,6 +88,7 @@ public class StoresQueryService {
      */
     public Map<Long, Long> getVisitsPerCategoryPerMinute(String category, long timeFrom, long timeTo) {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
+        return new HashMap<>();
     }
 
     /**
@@ -107,6 +108,7 @@ public class StoresQueryService {
      */
     public Map<Long, Double> getAverageLatencyPerUrlPerMinute(String url, long timeFrom, long timeTo) {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
+        return new HashMap<>();
     }
 
     /**
@@ -118,5 +120,6 @@ public class StoresQueryService {
      */
     public Map<String, Map<Long, Long>> getAllCategoriesVisitsPerMinute(long timeFrom, long timeTo) {
         // TODO: À IMPLEMENTER PAR L'ÉTUDIANT
+        return new HashMap<>();
     }
 }
